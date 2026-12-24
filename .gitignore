@@ -1,0 +1,47 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+/.codex/
+/.agents/
+*.pem
+*.key
+
+# Python and local development
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+.venv-*/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+*.whl
+*.tar.gz
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Research inputs and generated outputs
+/results/
+/Visuals/
+/data/
+/checkpoints/
+/dataAnalysis/*_outputs/
+/dataAnalysis/*_figures/
+*.csv
+*.jsonl
+*.parquet
+*.pkl
+*.pickle
+*.log
+/example-output/

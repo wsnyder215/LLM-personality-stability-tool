@@ -1,0 +1,104 @@
+{
+  "name": "persona_pca_05",
+  "trait_columns": [
+    "Openness",
+    "Conscientiousness",
+    "Extraversion",
+    "Agreeableness",
+    "Neuroticism",
+    "Psychopathy",
+    "Machiavellianism",
+    "Narcissism"
+  ],
+  "scaler": {
+    "method": "StandardScaler",
+    "means": {
+      "Openness": 4.051530612244897,
+      "Conscientiousness": 4.1309523809523805,
+      "Extraversion": 3.4457908163265305,
+      "Agreeableness": 3.6558956916099774,
+      "Neuroticism": 2.3405612244897958,
+      "Psychopathy": 2.4676870748299318,
+      "Machiavellianism": 3.3554421768707487,
+      "Narcissism": 3.488662131519274
+    },
+    "scales": {
+      "Openness": 0.6732101773892322,
+      "Conscientiousness": 0.6743113280939059,
+      "Extraversion": 0.8274304102419799,
+      "Agreeableness": 0.9776140788571555,
+      "Neuroticism": 0.8181769127378723,
+      "Psychopathy": 0.9731991680261277,
+      "Machiavellianism": 0.8544652399622539,
+      "Narcissism": 0.8222221909539688
+    }
+  },
+  "pca": {
+    "loadings": {
+      "PC1": {
+        "Openness": 0.2230668755910426,
+        "Conscientiousness": 0.12598898279704973,
+        "Extraversion": 0.32233063813147406,
+        "Agreeableness": -0.33036289151650866,
+        "Neuroticism": -0.12987026347421587,
+        "Psychopathy": 0.4900535250708623,
+        "Machiavellianism": 0.4591355313404378,
+        "Narcissism": 0.5034948718208723
+      },
+      "PC2": {
+        "Openness": -0.44737883469781836,
+        "Conscientiousness": -0.224061400379865,
+        "Extraversion": -0.3876829371568707,
+        "Agreeableness": -0.4685307256044037,
+        "Neuroticism": 0.5162107631734071,
+        "Psychopathy": 0.14451056761871547,
+        "Machiavellianism": 0.29338229888893874,
+        "Narcissism": -0.07999710654364378
+      },
+      "PC3": {
+        "Openness": -0.33969851321245836,
+        "Conscientiousness": 0.798903431395658,
+        "Extraversion": -0.28700068682152285,
+        "Agreeableness": -0.1868397440987622,
+        "Neuroticism": -0.33530970781668756,
+        "Psychopathy": -0.11480417293033968,
+        "Machiavellianism": 0.05695222333145296,
+        "Narcissism": -0.014952899178577728
+      },
+      "PC4": {
+        "Openness": 0.5542573335627742,
+        "Conscientiousness": 0.4559680462300878,
+        "Extraversion": 0.04485702304364719,
+        "Agreeableness": -0.17971562059053675,
+        "Neuroticism": 0.6353538426101555,
+        "Psychopathy": -0.17544417911222007,
+        "Machiavellianism": -0.09018690590601489,
+        "Narcissism": -0.08940497138117987
+      },
+      "PC5": {
+        "Openness": -0.4974107520052117,
+        "Conscientiousness": 0.07216386405439712,
+        "Extraversion": 0.7417025006280173,
+        "Agreeableness": -0.20891029776071363,
+        "Neuroticism": 0.18580763556317034,
+        "Psychopathy": -0.2193169812627217,
+        "Machiavellianism": -0.2532548387836855,
+        "Narcissism": 0.08274285162420734
+      }
+    },
+    "explained_variance_ratio": {
+      "PC1": 0.43476628237449416,
+      "PC2": 0.25385716331070024,
+      "PC3": 0.13927194737489865,
+      "PC4": 0.07090132334299071,
+      "PC5": 0.052181116667511754
+    }
+  },
+  "metadata": {
+    "n_observations": 196,
+    "n_components_requested": 0.95,
+    "source_data": "results/05personaInit_pca_results.csv",
+    "supplemental_data": "results/05personaInit_pca_results_sd3.csv",
+    "fitted_by": "dataAnalysis/generate_pca_loadings.py"
+  }
+}

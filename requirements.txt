@@ -1,0 +1,2 @@
+# Install the local project and its offline test suite from the project root.
+.[test]

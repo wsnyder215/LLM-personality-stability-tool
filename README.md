@@ -154,4 +154,4 @@ The development of research tools contained in this repository was supported in 
 funding provided by the National Aeronautics and Space Administration (NASA), under award number
 80NSSC25M7087, Michigan Space Grant Consortium (MSGC).
 
-Codex helped write portions of the code and documentation. Redistribution permissions for several incorporated materials and the project's own software license still need confirmation. [Sources, notices and release actions](THIRD_PARTY.md)
+Codex helped write portions of the code and documentation. Redistribution permissions for several incorporated materials and the project's own software license still need confirmation.

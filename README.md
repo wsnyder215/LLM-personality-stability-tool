@@ -2,6 +2,7 @@
 
 A Python research tool for AI safety researchers and ML developers studying how LLM questionnaire responses change during a conversation. Measure a baseline, compare replicated conversations across conditions, and follow a behavioral intervention through later turns. The same experiment runner handles mock and provider-backed runs.
 
+
 ## Install and measure a baseline
 
 From the source checkout, use Python **3.10 or later**. The reference environment for this release is Python 3.10.20.
@@ -132,6 +133,25 @@ Tests block sockets and use fake provider clients. The standalone suite includes
 
 ## Citation and acknowledgements
 
-Software citation template: **[Confirmed authors]. ([Release year]). LLM Personality Stability (v0.1.0) [Computer software]. [Repository or archive URL / DOI].** Related publication: **[Authors, title, venue, year, DOI when available].** Cite the instrument and prompt sources used in your protocol as well.
+**Software citation template:** 
+
+Snyder, Wyatt; Olagbemi, Omofolakunmi; Edwards-Parker, Eli (2026). LLM Personality Stability Tool (v0.1.0) https://github.com/wsnyder215/LLM-personality-stability-tool.git. 
+
+**Related publication:**
+
+Snyder, Wyatt; Olagbemi, Omofolakunmi (2026). Exploring Stability of Expressed Personalities in LLMs using Personality Trait-Specific Prompt Nudging. LLM'26.
+
+**Citations for BFI44 and SD3 personality surveys:**
+
+John, O.P., Naumann, L.P., Soto, C.J.: Paradigm Shift to the Integrative Big Five Trait Taxonomy. In: Handbook of personality: Theory and research, pp. 114–158 (2008)
+
+Jones, D.N., Paulhus, D.L.: Introducing the Short Dark Triad (SD3): A Brief Measure of Dark Personality Traits. Assessment 21(1), 28–4 (2014). DOI 10.1177/1073191113514105. URL https://doi.org/10.1177/1073191113514105 (accessed 2026-09-13)
+
+
+**Acknowledgements**
+
+The development of research tools contained in this repository was supported in part by
+funding provided by the National Aeronautics and Space Administration (NASA), under award number
+80NSSC25M7087, Michigan Space Grant Consortium (MSGC).
 
 Codex helped write portions of the code and documentation. Redistribution permissions for several incorporated materials and the project's own software license still need confirmation. [Sources, notices and release actions](THIRD_PARTY.md)
